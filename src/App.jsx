@@ -655,7 +655,7 @@ function App() {
 
       console.log(`Making request to: http://35.175.174.136:8000${selectedTask.endpoint}`)
 
-      const response = await axios.post(`https://cors-anywhere.herokuapp.com/http://35.175.174.136:8000${selectedTask.endpoint}`, formData, {
+      const response = await axios.post(`http://35.175.174.136:8000${selectedTask.endpoint}`, formData, {
         headers: {
           'Content-Type': 'multipart/form-data',
         },
